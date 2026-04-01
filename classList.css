@@ -1,0 +1,15 @@
+.classe1{
+    width: 600px;
+    height: 1200px;
+    padding: 250px;
+    border: 2px green solid;
+}
+.classe2{
+    background-color: pink;
+    color: white;
+}
+.classe3{
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 50px;
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="exerciciocalculadora.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Desconto</h1>
+        <label>Preço do produto:</label>
+        <input type="number" id="preco" placeholder="Digite o preço">
+        <label>Porcentagem de desconto (%):</label>
+        <div class="linha">
+            <input type="number" id="desconto" placeholder="Digite o desconto">
+            <button onclick="calcularDesconto()">Calcular</button>
+        </div>
+        <div class="resultado">
+            <p id="valorDesconto">Valor do desconto: R$ 0.00</p>
+            <p id="precoFinal">Preço final com desconto: R$ 0.00</p>
+        </div>
+    </div>
+    <script src="exerciciocalculadora.js"></script>
+</body>
+</html>
